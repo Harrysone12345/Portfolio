@@ -831,3 +831,11 @@ section, .cat-nav{position:relative;z-index:2;}
 /* images placed inside the text column, and tall diagrams */
 .project-body .project-gallery{margin-top:1.8rem;}
 .project-gallery.tall img:only-child{max-height:none;}
+
+/* featured gallery with an even number of images: let the last one span the full width */
+.project-gallery.featured img:last-child:nth-child(even){
+  grid-column:1 / -1;
+  height:auto;
+  max-height:300px;
+  object-fit:contain;
+}
