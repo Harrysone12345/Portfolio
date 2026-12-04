@@ -847,8 +847,11 @@ section, .cat-nav{position:relative;z-index:2;}
 .project-gallery.collage img,
 .project-gallery.collage img:first-child{
   grid-column:auto;
-  height:200px;
+  height:150px;
   max-height:none;
   object-fit:contain;
   background:#fff;
 }
+
+.project-gallery.compact img:only-child{max-height:240px;}
+.project-desc + .project-desc{margin-top:0.9rem;}
