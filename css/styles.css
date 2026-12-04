@@ -855,3 +855,14 @@ section, .cat-nav{position:relative;z-index:2;}
 
 .project-gallery.compact img:only-child{max-height:240px;}
 .project-desc + .project-desc{margin-top:0.9rem;}
+
+/* featured gallery: one wide image on top, then three equal tiles */
+.project-gallery.featured.three-up{grid-template-columns:repeat(3, 1fr);}
+.project-gallery.featured.three-up img:not(:first-child),
+.project-gallery.featured.three-up img:last-child:nth-child(even){
+  grid-column:auto;
+  height:105px;
+  max-height:none;
+  object-fit:contain;
+  background:#fff;
+}
