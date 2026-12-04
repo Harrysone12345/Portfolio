@@ -840,9 +840,15 @@ section, .cat-nav{position:relative;z-index:2;}
   object-fit:contain;
 }
 
-/* collage: show the smaller views whole instead of cropped */
-.project-gallery.collage img:not(:first-child){
+/* collage: three equal tiles, each view shown whole instead of cropped */
+.project-gallery.collage{
+  grid-template-columns:repeat(3, 1fr);
+}
+.project-gallery.collage img,
+.project-gallery.collage img:first-child{
+  grid-column:auto;
   height:200px;
+  max-height:none;
   object-fit:contain;
   background:#fff;
 }
