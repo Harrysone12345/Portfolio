@@ -839,3 +839,10 @@ section, .cat-nav{position:relative;z-index:2;}
   max-height:300px;
   object-fit:contain;
 }
+
+/* collage: show the smaller views whole instead of cropped */
+.project-gallery.collage img:not(:first-child){
+  height:200px;
+  object-fit:contain;
+  background:#fff;
+}

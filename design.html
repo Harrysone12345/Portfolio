@@ -43,14 +43,51 @@
   -->
 
   <div class="section-head">
-    <span class="mono-label">04 sheets shown</span>
+    <span class="mono-label">05 sheets shown</span>
   </div>
 
   <div class="project-list">
 
     <article class="project-card">
       <div class="project-body">
-        <span class="project-num">DES-01 / NAVAIR / VT AOE 4065</span>
+        <span class="project-num">DES-01 / PERSONAL PROJECT</span>
+        <h3 class="project-title">Live Flight Tracker Display</h3>
+        <p class="project-desc">A desk and wall display that shows live flight data in real time. A 128&times;64 LED matrix shows the flight number, route, altitude, local time and date, and an aircraft icon. An ESP32 board drives the panel, and a Python script pulls live flight data from a tracking API over Wi-Fi.</p>
+        <p class="project-desc">I designed the enclosure in NX as a custom frame that either hangs on a wall or sits on a desk using retractable rear legs. A dual power-cable outlet at the bottom center keeps the cables out of the way in either orientation. The frame is designed to be 3D printed, and the panel, controller, and power supply are off-the-shelf parts that will be outsourced. The wiring schematic shows the build: a 5&nbsp;V 4&nbsp;A supply feeds the ESP32 and the panel, and the ESP32 sends HUB75 data to the panel.</p>
+        <div class="project-tools">
+          <span class="tool-tag">Siemens NX</span>
+          <span class="tool-tag">Python</span>
+          <span class="tool-tag">ESP32</span>
+          <span class="tool-tag">3D Printing</span>
+        </div>
+      </div>
+      <div class="project-media">
+        <div class="project-gallery">
+          <img src="images/flight-tracker/wiring-schematic.png" alt="Wiring schematic: a 5 V 4 A supply powers an ESP32 dev board and a 64x32 HUB75 LED panel, and the ESP32 connects over Wi-Fi to a flight data API" loading="lazy">
+        </div>
+        <p class="media-caption">Wiring schematic / ESP32, HUB75 panel, 5&nbsp;V supply</p>
+
+        <div class="project-gallery">
+          <img src="images/flight-tracker/front-view.png" alt="Front view of the flight tracker CAD model showing flight DL2602, route ATL to LAX, altitude 34,000 ft, time, and date" loading="lazy">
+        </div>
+        <p class="media-caption">Front view / live flight readout</p>
+
+        <div class="project-gallery featured collage">
+          <img src="images/flight-tracker/desk-isometric.png" alt="Isometric CAD view of the flight tracker in desk mode, standing on its rear legs" loading="lazy">
+          <img src="images/flight-tracker/back-isometric.png" alt="Isometric CAD view of the back of the flight tracker with the legs deployed and the electronics visible" loading="lazy">
+          <img src="images/flight-tracker/back-view.png" alt="Back view of the flight tracker showing the electronics layout and the bottom-center cable port" loading="lazy">
+        </div>
+        <p class="media-caption">Desk mode / rear isometric / rear electronics layout</p>
+      </div>
+      <div class="title-block">
+        <span>Personal Project</span>
+        <span>2026</span>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-body">
+        <span class="project-num">DES-02 / NAVAIR / VT AOE 4065</span>
         <h3 class="project-title">Carrier-Based CCA Concept Design</h3>
         <p class="project-desc">My senior design team Gobbleworks is designing a fully autonomous, carrier-integrated Collaborative Combat Aircraft (CCA) for the strike mission in collaboration with NAVAIR, with a $30M unit-cost threshold at 500 aircraft and a 500&nbsp;nm combat radius (700&nbsp;nm objective). I lead aerodynamic design and analysis, covering planform, drag, and inlet shaping, and contribute to avionics systems integration. The team developed four distinct concepts against one shared design mission, and the design has since converged on Concept A. The current revision, Concept A rev F, is a single-engine, mid-wing design with a V-tail, folding outer wing panels, hybrid weapon carriage, and a bottom fuselage inlet, sized to stay within carrier span and spot-factor limits. Team scope spans concept sizing, autonomy architecture, mission planning, and cost analysis.</p>
         <div class="project-tools">
@@ -75,7 +112,7 @@
 
     <article class="project-card text-only">
       <div class="project-body">
-        <span class="project-num">DES-02 / NORTHROP GRUMMAN — MISSION SYSTEMS</span>
+        <span class="project-num">DES-03 / NORTHROP GRUMMAN — MISSION SYSTEMS</span>
         <h3 class="project-title">Submarine Tilt-Pad Bearing Rebuild &amp; Stiffness Validation</h3>
         <p class="project-desc">Rebuilt a legacy submarine tilt-pad bearing assembly in NX, worked out operational 6-degree-of-freedom stiffness by hand using beam theory, and validated the results with FEA in Abaqus, landing within 7% of predicted values.</p>
         <div class="project-tools">
@@ -92,7 +129,7 @@
 
     <article class="project-card text-only">
       <div class="project-body">
-        <span class="project-num">DES-03 / NORTHROP GRUMMAN — MISSION SYSTEMS</span>
+        <span class="project-num">DES-04 / NORTHROP GRUMMAN — MISSION SYSTEMS</span>
         <h3 class="project-title">On-site Rapid Prototyping</h3>
         <p class="project-desc">Designed and fabricated parts on demand for engineering teams using 3D printing, laser cutting, and CNC machining to speed up design iteration and testing.  Examples include equipment inserts, shadowboards for manufacturing, and a shadowboard shop cart built out of 80/20 extrusions.</p>
         
@@ -110,7 +147,7 @@
 
     <article class="project-card text-only">
       <div class="project-body">
-        <span class="project-num">DES-04 / HII — NEWPORT NEWS SHIPBUILDING</span>
+        <span class="project-num">DES-05 / HII — NEWPORT NEWS SHIPBUILDING</span>
         <h3 class="project-title">Reactor Valve Failure Mode Analysis</h3>
         <p class="project-desc">Carried out a by-hand failure mode analysis on a CVN reactor valve component to re-verify a legacy factor of safety against updated Naval valve operation standards and procedures.</p>
         <div class="project-tools">

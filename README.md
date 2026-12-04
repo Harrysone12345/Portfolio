@@ -32,4 +32,4 @@ Copy `coding.html` to a new file, edit the content, then add a nav link in the `
 page and a new row in the `<ol class="toc">` on `index.html`.
 
 ## Resume
-Replace `files/Harrison_Tracy_Resume.pdf` (keep the same filename and both links keep working).
+Replace `files/HTracy_resume.pdf` (keep the same filename and both links keep working).
