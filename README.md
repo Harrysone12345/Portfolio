@@ -33,3 +33,15 @@ page and a new row in the `<ol class="toc">` on `index.html`.
 
 ## Resume
 Replace `files/HTracy_resume.pdf` (keep the same filename and both links keep working).
+
+## Portfolio as a PDF
+
+Some applications want a portfolio file instead of a link. `tools/portfolio_to_pdf.py` downloads the live site (home page plus every category page) and prints it as a multi-page PDF.
+
+```
+pip install requests beautifulsoup4 pillow playwright
+playwright install chromium
+python tools/portfolio_to_pdf.py --out Harrison_Tracy_Portfolio.pdf
+```
+
+Use `--url http://localhost:8000/` to convert a local copy instead of the live site.
